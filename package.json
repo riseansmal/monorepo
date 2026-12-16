@@ -54,7 +54,7 @@
     "eslint-config-prettier": "10.1.8",
     "prettier": "3.9.6",
     "vitest": "5.0.3",
-    "vite": "8.2.4",
+    "vite": "8.2.6",
     "@playwright/test": "1.63.0",
     "@changesets/cli": "3.0.2",
     "@commitlint/cli": "21.2.2",
